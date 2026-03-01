@@ -1,0 +1,194 @@
+[
+  {
+    "rank": 1,
+    "institute": "Motilal Nehru National Institute of Technology Allahabad",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "rank": 2,
+    "institute": "National Institute of Technology Calicut",
+    "city": "Kozhikode",
+    "state": "Kerala"
+  },
+  {
+    "rank": 3,
+    "institute": "National Institute of Technology, Tiruchirappalli",
+    "city": "Tiruchirappalli",
+    "state": "Tamil Nadu"
+  },
+  {
+    "rank": 4,
+    "institute": "Indian Institute of Engineering Science and Technology, Shibpur",
+    "city": "Shibpur-Howrah",
+    "state": "West Bengal"
+  },
+  {
+    "rank": 5,
+    "institute": "National Institute of Technology Delhi",
+    "city": "Delhi",
+    "state": "Delhi"
+  },
+  {
+    "rank": 6,
+    "institute": "National Institute of Technology Karnataka, Surathkal",
+    "city": "Mangalore",
+    "state": "Karnataka"
+  },
+  {
+    "rank": 7,
+    "institute": "National Institute of Technology Hamirpur",
+    "city": "Shibpur-Howrah",
+    "state": "West Bengal"
+  },
+  {
+    "rank": 8,
+    "institute": "Visvesvaraya National Institute of Technology, Nagpur",
+    "city": "Nagpur",
+    "state": "Maharashtra"
+  },
+  {
+    "rank": 9,
+    "institute": "National Institute of Technology, Rourkela",
+    "city": "Rourkela",
+    "state": "Odisha"
+  },
+  {
+    "rank": 10,
+    "institute": "Dr. B R Ambedkar National Institute of Technology, Jalandhar",
+    "city": "Jalandhar",
+    "state": "Punjab"
+  },
+  {
+    "rank": 11,
+    "institute": "National Institute of Technology, Warangal",
+    "city": "Warangal",
+    "state": "Telangana"
+  },
+  {
+    "rank": 12,
+    "institute": "Maulana Azad National Institute of Technology Bhopal",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "rank": 13,
+    "institute": "National Institute of Technology, Jamshedpur",
+    "city": "Jamshedpur",
+    "state": "Jharkhand"
+  },
+  {
+    "rank": 14,
+    "institute": "National Institute of Technology Durgapur",
+    "city": "Durgapur",
+    "state": "West Bengal"
+  },
+  {
+    "rank": 15,
+    "institute": "National Institute of Technology, Kurukshetra",
+    "city": "Kurukshetra",
+    "state": "Haryana"
+  },
+  {
+    "rank": 16,
+    "institute": "National Institute of Technology Patna",
+    "city": "Patna",
+    "state": "Bihar"
+  },
+  {
+    "rank": 17,
+    "institute": "Malaviya National Institute of Technology Jaipur",
+    "city": "Jaipur",
+    "state": "Rajasthan"
+  },
+  {
+    "rank": 18,
+    "institute": "National Institute of Technology, Uttarakhand",
+    "city": "Srinagar, Pauri",
+    "state": "Uttarakhand"
+  },
+  {
+    "rank": 19,
+    "institute": "National Institute of Technology Raipur",
+    "city": "Raipur",
+    "state": "Chhattisgarh"
+  },
+  {
+    "rank": 20,
+    "institute": "National Institute of Technology Arunachal Pradesh",
+    "city": "Jote/Itanagar",
+    "state": "Arunachal Pradesh"
+  },
+  {
+    "rank": 21,
+    "institute": "National Institute of Technology, Srinagar",
+    "city": "Srinagar",
+    "state": "Jammu and Kashmir"
+  },
+  {
+    "rank": 22,
+    "institute": "National Institute of Technology, Silchar",
+    "city": "Silchar",
+    "state": "Assam"
+  },
+  {
+    "rank": 23,
+    "institute": "National Institute of Technology Goa",
+    "city": "Goa",
+    "state": "Goa"
+  },
+  {
+    "rank": 24,
+    "institute": "Sardar Vallabhbhai National Institute of Technology, Surat",
+    "city": "Surat",
+    "state": "Gujarat"
+  },
+  {
+    "rank": 25,
+    "institute": "National Institute of Technology, Andhra Pradesh",
+    "city": "Tadepalligudem",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "rank": 26,
+    "institute": "National Institute of Technology, Mizoram",
+    "city": "Aizawl",
+    "state": "Mizoram"
+  },
+  {
+    "rank": 27,
+    "institute": "National Institute of Technology Meghalaya",
+    "city": "Shillong",
+    "state": "Meghalaya"
+  },
+  {
+    "rank": 28,
+    "institute": "National Institute of Technology, Manipur",
+    "city": "Imphal",
+    "state": "Manipur"
+  },
+  {
+    "rank": 29,
+    "institute": "National Institute of Technology Nagaland",
+    "city": "Dimapur",
+    "state": "Nagaland"
+  },
+  {
+    "rank": 30,
+    "institute": "National Institute of Technology Agartala",
+    "city": "Agartala",
+    "state": "Tripura"
+  },
+  {
+    "rank": 31,
+    "institute": "National Institute of Technology Puducherry",
+    "city": "Puducherry",
+    "state": "Puducherry"
+  },
+  {
+    "rank": 32,
+    "institute": "National Institute of Technology Sikkim",
+    "city": "Sikkim",
+    "state": "Sikkim"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "is_upcoming_batch": false,
+  "upcoming_batch_message": "This institute was established recently. The first pioneer batch will sit for placements in 2027.",
+  "placement_season": "Placement Season 2024-2025",
+  "main_median_salary": "₹20.5 LPA",
+  "main_average_salary": "₹22.8 LPA",
+  "main_highest_salary": "₹64 LPA",
+  "placed_percentage": 88,
+  "eligible_branches_year": "2024",
+  "eligible_branches": [
+    "Computer Science",
+    "Data Science",
+    "Artificial Intelligence",
+    "Electrical Engineering",
+    "Electronics",
+    "Mechanical Engineering"
+  ],
+  "ppo_count": "45",
+  "top_stipend": "₹1.5L/month",
+  "median_salaries": [15.0, 17.5, 19.2, 20.5],
+  "branch_list": [
+    {
+      "branchName": "Computer Science and Engineering (CSE)",
+      "branchAverage": "22.5 LPA",
+      "placementRate": "98% (120/122 registered students)",
+      "highestPackage": "64 LPA",
+      "lowestPackage": "8 LPA",
+      "medianPackage": "20 LPA"
+    },
+    {
+      "branchName": "Electronics & Comm. Eng. (ECE)",
+      "branchAverage": "18.5 LPA",
+      "placementRate": "92%",
+      "highestPackage": "42 LPA",
+      "lowestPackage": "7.5 LPA",
+      "medianPackage": "17 LPA"
+    }
+  ]
+}

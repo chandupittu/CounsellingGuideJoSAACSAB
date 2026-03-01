@@ -1,0 +1,32 @@
+[
+  {
+    "rank": 1,
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "rank": 2,
+    "institute": "Indian Institute of Information Technology, Allahabad",
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "rank": 3,
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "city": "Jabalpur",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "rank": 4,
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "city": "Kancheepuram",
+    "state": "Tamil Nadu"
+  },
+  {
+    "rank": 5,
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "city": "Kurnool",
+    "state": "Andhra Pradesh"
+  }
+]

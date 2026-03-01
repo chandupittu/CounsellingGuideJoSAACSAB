@@ -1,0 +1,2011 @@
+[
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 2538,
+    "closing_rank": 3233
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 4902,
+    "closing_rank": 6583
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 4044,
+    "closing_rank": 5946
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 12961,
+    "closing_rank": 13366
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Integrated B. Tech. (IT) and M. Tech (IT) (5 Years, Integrated B. Tech. and M. Tech.)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 3300,
+    "closing_rank": 5055
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Integrated B. Tech. (IT) and M. Tech (IT) (5 Years, Integrated B. Tech. and M. Tech.)",
+    "gender": "Female-only",
+    "opening_rank": 9391,
+    "closing_rank": 9676
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Integrated B. Tech. (IT) and MBA (5 Years, Integrated B. Tech. and MBA)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 4996,
+    "closing_rank": 5745
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Integrated B. Tech. (IT) and MBA (5 Years, Integrated B. Tech. and MBA)",
+    "gender": "Female-only",
+    "opening_rank": 9756,
+    "closing_rank": 10281
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Mathematics and Scientific Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 3438,
+    "closing_rank": 4475
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior",
+    "program": "Mathematics and Scientific Computing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 7325,
+    "closing_rank": 8474
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan",
+    "program": "Artificial Intelligence and Data Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8874,
+    "closing_rank": 10485
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan",
+    "program": "Artificial Intelligence and Data Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 13205,
+    "closing_rank": 14939
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6766,
+    "closing_rank": 9992
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 12749,
+    "closing_rank": 15304
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10401,
+    "closing_rank": 12674
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 16402,
+    "closing_rank": 17834
+  },
+  {
+    "institute": "Indian Institute of Information Technology Guwahati",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 5147,
+    "closing_rank": 7560
+  },
+  {
+    "institute": "Indian Institute of Information Technology Guwahati",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10171,
+    "closing_rank": 13143
+  },
+  {
+    "institute": "Indian Institute of Information Technology Guwahati",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7830,
+    "closing_rank": 15474
+  },
+  {
+    "institute": "Indian Institute of Information Technology Guwahati",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10305,
+    "closing_rank": 16454
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Computer Science and Engineering (Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12304,
+    "closing_rank": 14046
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Computer Science and Engineering (Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18179,
+    "closing_rank": 18179
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11134,
+    "closing_rank": 14582
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 17365,
+    "closing_rank": 17885
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 14516,
+    "closing_rank": 14705
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18373,
+    "closing_rank": 18373
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12997,
+    "closing_rank": 15433
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18618,
+    "closing_rank": 18618
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kilohrad, Sonepat, Haryana",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7783,
+    "closing_rank": 11745
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kilohrad, Sonepat, Haryana",
+    "program": "CSE (Data Science & Analytics) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11034,
+    "closing_rank": 12531
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kilohrad, Sonepat, Haryana",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10522,
+    "closing_rank": 12699
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8787,
+    "closing_rank": 11776
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10855,
+    "closing_rank": 13033
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh",
+    "program": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12103,
+    "closing_rank": 12868
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh",
+    "program": "Computer Science and Engineering (Data Science) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11162,
+    "closing_rank": 12405
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12908,
+    "closing_rank": 14238
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 17723,
+    "closing_rank": 17723
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7544,
+    "closing_rank": 10110
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10616,
+    "closing_rank": 13421
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6416,
+    "closing_rank": 9854
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 8526,
+    "closing_rank": 12578
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9574,
+    "closing_rank": 11517
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 13799,
+    "closing_rank": 15367
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8503,
+    "closing_rank": 10344
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 12800,
+    "closing_rank": 15285
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 5465,
+    "closing_rank": 9585
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10755,
+    "closing_rank": 15123
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10148,
+    "closing_rank": 13598
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 16198,
+    "closing_rank": 17815
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8241,
+    "closing_rank": 10216
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 15242,
+    "closing_rank": 15359
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 2293,
+    "closing_rank": 5713
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 3175,
+    "closing_rank": 7806
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1073,
+    "closing_rank": 2409
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 3019,
+    "closing_rank": 4713
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad",
+    "program": "Information Technology-Business Informatics (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1635,
+    "closing_rank": 2458
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad",
+    "program": "Information Technology-Business Informatics (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 5102,
+    "closing_rank": 5325
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "B.Tech in Mechanical Engineering and M.Tech in AI and Robotics (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9973,
+    "closing_rank": 11439
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "B.Tech in Mechanical Engineering and M.Tech in AI and Robotics (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 14109,
+    "closing_rank": 16856
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7632,
+    "closing_rank": 8559
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 11338,
+    "closing_rank": 11338
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "B.Tech. in Electronics and Communication Engineering and M.Tech. in Microelectronics and VLSI Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6196,
+    "closing_rank": 8726
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "B.Tech. in Electronics and Communication Engineering and M.Tech. in Microelectronics and VLSI Systems (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 10730,
+    "closing_rank": 10730
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 4167,
+    "closing_rank": 6002
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 6104,
+    "closing_rank": 8899
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 5650,
+    "closing_rank": 7427
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 7911,
+    "closing_rank": 10516
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Computer Science and Engineering with Major in Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 4987,
+    "closing_rank": 6150
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Computer Science and Engineering with Major in Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 7540,
+    "closing_rank": 8172
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Design Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 13726,
+    "closing_rank": 14681
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6422,
+    "closing_rank": 8028
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 8928,
+    "closing_rank": 10405
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Engineering Physics (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9286,
+    "closing_rank": 11589
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10610,
+    "closing_rank": 12492
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 14593,
+    "closing_rank": 17148
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Smart Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12731,
+    "closing_rank": 14676
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",
+    "program": "Smart Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 13790,
+    "closing_rank": 16667
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 3278,
+    "closing_rank": 4946
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 6006,
+    "closing_rank": 9866
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 4990,
+    "closing_rank": 6667
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10444,
+    "closing_rank": 11108
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10558,
+    "closing_rank": 13777
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 14663,
+    "closing_rank": 18619
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Smart Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12601,
+    "closing_rank": 15752
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",
+    "program": "Smart Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 19281,
+    "closing_rank": 19620
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 14637,
+    "closing_rank": 16048
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18606,
+    "closing_rank": 20999
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 14548,
+    "closing_rank": 17033
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18439,
+    "closing_rank": 22222
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 15883,
+    "closing_rank": 17469
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 21861,
+    "closing_rank": 22535
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering with specialization in Quantum Technologies (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 13566,
+    "closing_rank": 15760
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Computer Science and Engineering with specialization in Quantum Technologies (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18194,
+    "closing_rank": 19582
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 16080,
+    "closing_rank": 18045
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 19631,
+    "closing_rank": 23097
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Electronics and Communication Engineering with specialization in VLSI and Embedded Systems (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 17098,
+    "closing_rank": 18735
+  },
+  {
+    "institute": "INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR",
+    "program": "Electronics and Communication Engineering with specialization in VLSI and Embedded Systems (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 22336,
+    "closing_rank": 23699
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli",
+    "program": "Computer Science and Engineering (Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 5359,
+    "closing_rank": 9265
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6815,
+    "closing_rank": 9527
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10691,
+    "closing_rank": 13155
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9572,
+    "closing_rank": 12132
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 12686,
+    "closing_rank": 15086
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli",
+    "program": "Electronics and Communication Engineering (VLSI Design) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7595,
+    "closing_rank": 10573
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow",
+    "program": "Computer Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 2468,
+    "closing_rank": 3480
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow",
+    "program": "Computer Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 2007,
+    "closing_rank": 3310
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow",
+    "program": "Computer Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 5335,
+    "closing_rank": 7473
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow",
+    "program": "Computer Science and Business (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 3414,
+    "closing_rank": 4048
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow",
+    "program": "Computer Science and Business (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 6850,
+    "closing_rank": 7506
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 3630,
+    "closing_rank": 4168
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 7597,
+    "closing_rank": 10253
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8318,
+    "closing_rank": 13682
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 11374,
+    "closing_rank": 16670
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad",
+    "program": "Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10419,
+    "closing_rank": 14477
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad",
+    "program": "Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 12671,
+    "closing_rank": 17691
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12198,
+    "closing_rank": 15131
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 13129,
+    "closing_rank": 18064
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11785,
+    "closing_rank": 12973
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 13776,
+    "closing_rank": 15627
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8269,
+    "closing_rank": 11442
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 11606,
+    "closing_rank": 13020
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11080,
+    "closing_rank": 12062
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 15389,
+    "closing_rank": 15389
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11052,
+    "closing_rank": 14091
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 16959,
+    "closing_rank": 16959
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Electronics and Communication Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11106,
+    "closing_rank": 13689
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Electronics and Communication Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 16355,
+    "closing_rank": 17629
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 15303,
+    "closing_rank": 16275
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 20034,
+    "closing_rank": 20248
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Mechanical Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 14920,
+    "closing_rank": 16027
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",
+    "program": "Mechanical Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 17841,
+    "closing_rank": 20243
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10024,
+    "closing_rank": 12621
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 11888,
+    "closing_rank": 15357
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8129,
+    "closing_rank": 11253
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10433,
+    "closing_rank": 11989
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9737,
+    "closing_rank": 12646
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 13260,
+    "closing_rank": 14308
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10949,
+    "closing_rank": 12986
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 12142,
+    "closing_rank": 16243
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi",
+    "program": "B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12995,
+    "closing_rank": 14515
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10203,
+    "closing_rank": 12777
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi",
+    "program": "Computer Science and Engineering (with Specialization of Data Science and Artificial Intelligence) (4 Years, B. Tech / B. Tech (Hons.))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11337,
+    "closing_rank": 12675
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 13261,
+    "closing_rank": 15091
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi",
+    "program": "Electronics and Communication Engineering (with Specialization of Embedded Systems and Internet of Things) (4 Years, B. Tech / B. Tech (Hons.))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11153,
+    "closing_rank": 14493
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6977,
+    "closing_rank": 9982
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur",
+    "program": "Computer Science Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7177,
+    "closing_rank": 9961
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur",
+    "program": "Computer Science Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8478,
+    "closing_rank": 10702
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur",
+    "program": "Computer Science Engineering (Human Computer Interaction and Gaming Technology) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9807,
+    "closing_rank": 11389
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10308,
+    "closing_rank": 13452
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur",
+    "program": "Electronics and Communication Engineering (Internet of Things) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10403,
+    "closing_rank": 13469
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Pune",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 5122,
+    "closing_rank": 7411
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Pune",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 9175,
+    "closing_rank": 12784
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Pune",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6859,
+    "closing_rank": 10070
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Pune",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 11627,
+    "closing_rank": 14200
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10861,
+    "closing_rank": 14488
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 14896,
+    "closing_rank": 18314
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 13838,
+    "closing_rank": 15417
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18957,
+    "closing_rank": 18957
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 14587,
+    "closing_rank": 15023
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 18967,
+    "closing_rank": 18967
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Mechatronics and Automation Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 15260,
+    "closing_rank": 16593
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur",
+    "program": "Mechatronics and Automation Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 20439,
+    "closing_rank": 20799
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10257,
+    "closing_rank": 11396
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6334,
+    "closing_rank": 10027
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Computer Science and Engineering (Artificial Intelligence) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7359,
+    "closing_rank": 9857
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Computer Science and Engineering (Cyber Physical System) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9064,
+    "closing_rank": 12148
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7861,
+    "closing_rank": 10953
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Computer Science and Engineering (Data Science) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6925,
+    "closing_rank": 9364
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9178,
+    "closing_rank": 12881
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9206,
+    "closing_rank": 12095
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal",
+    "program": "Physics and Computational Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 13308,
+    "closing_rank": 15436
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6458,
+    "closing_rank": 9880
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 13169,
+    "closing_rank": 15250
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 7215,
+    "closing_rank": 10304
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Computer Science and Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 10881,
+    "closing_rank": 11350
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6220,
+    "closing_rank": 10010
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 14797,
+    "closing_rank": 14986
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8846,
+    "closing_rank": 13356
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 15703,
+    "closing_rank": 17165
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Agartala",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 10886,
+    "closing_rank": 14416
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Agartala",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 15610,
+    "closing_rank": 18645
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9848,
+    "closing_rank": 13633
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 12560,
+    "closing_rank": 16687
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9076,
+    "closing_rank": 12624
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 14412,
+    "closing_rank": 15440
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12811,
+    "closing_rank": 14571
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 16451,
+    "closing_rank": 18462
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+    "program": "Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11296,
+    "closing_rank": 14306
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+    "program": "Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 17695,
+    "closing_rank": 17870
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8669,
+    "closing_rank": 13412
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 15185,
+    "closing_rank": 16773
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 12397,
+    "closing_rank": 15555
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 17934,
+    "closing_rank": 18816
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 229,
+    "closing_rank": 229
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior (PWD)",
+    "program": "Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 639,
+    "closing_rank": 639
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior (PWD)",
+    "program": "Integrated B. Tech. (IT) and M. Tech (IT) (5 Years, Integrated B. Tech. and M. Tech.)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 300,
+    "closing_rank": 300
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior (PWD)",
+    "program": "Integrated B. Tech. (IT) and MBA (5 Years, Integrated B. Tech. and MBA)",
+    "gender": "Female-only",
+    "opening_rank": 1091,
+    "closing_rank": 1091
+  },
+  {
+    "institute": "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior (PWD)",
+    "program": "Mathematics and Scientific Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 631,
+    "closing_rank": 631
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan (PWD)",
+    "program": "Artificial Intelligence and Data Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 709,
+    "closing_rank": 709
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 689,
+    "closing_rank": 841
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 922,
+    "closing_rank": 922
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kota, Rajasthan (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 740,
+    "closing_rank": 740
+  },
+  {
+    "institute": "Indian Institute of Information Technology Guwahati (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 605,
+    "closing_rank": 670
+  },
+  {
+    "institute": "Indian Institute of Information Technology Guwahati (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 725,
+    "closing_rank": 725
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 825,
+    "closing_rank": 902
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1262,
+    "closing_rank": 1262
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kilohrad, Sonepat, Haryana (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 535,
+    "closing_rank": 721
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kilohrad, Sonepat, Haryana (PWD)",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 558,
+    "closing_rank": 558
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 818,
+    "closing_rank": 934
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1202,
+    "closing_rank": 1202
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor (PWD)",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 357,
+    "closing_rank": 357
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 573,
+    "closing_rank": 663
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Sri City, Chittoor (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 691,
+    "closing_rank": 691
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat (PWD)",
+    "program": "Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1120,
+    "closing_rank": 1120
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 702,
+    "closing_rank": 863
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 874,
+    "closing_rank": 874
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1040,
+    "closing_rank": 1040
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat (PWD)",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1143,
+    "closing_rank": 1143
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 246,
+    "closing_rank": 246
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad (PWD)",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 97,
+    "closing_rank": 158
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad (PWD)",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 234,
+    "closing_rank": 234
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Allahabad (PWD)",
+    "program": "Information Technology-Business Informatics (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 198,
+    "closing_rank": 198
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram (PWD)",
+    "program": "B.Tech in Mechanical Engineering and M.Tech in AI and Robotics (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 739,
+    "closing_rank": 739
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 208,
+    "closing_rank": 208
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram (PWD)",
+    "program": "Computer Science and Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 313,
+    "closing_rank": 313
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram (PWD)",
+    "program": "Computer Science and Engineering with Major in Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 267,
+    "closing_rank": 267
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 494,
+    "closing_rank": 494
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram (PWD)",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 619,
+    "closing_rank": 619
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram (PWD)",
+    "program": "Smart Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 887,
+    "closing_rank": 887
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 268,
+    "closing_rank": 291
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 451,
+    "closing_rank": 451
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 962,
+    "closing_rank": 962
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur (PWD)",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 937,
+    "closing_rank": 937
+  },
+  {
+    "institute": "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur (PWD)",
+    "program": "Smart Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1113,
+    "closing_rank": 1113
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli (PWD)",
+    "program": "Computer Science and Engineering (Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 299,
+    "closing_rank": 299
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 389,
+    "closing_rank": 389
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 732,
+    "closing_rank": 732
+  },
+  {
+    "institute": "Indian Institute of Information Technology Tiruchirappalli (PWD)",
+    "program": "Electronics and Communication Engineering (VLSI Design) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 406,
+    "closing_rank": 406
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow (PWD)",
+    "program": "Computer Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 210,
+    "closing_rank": 210
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow (PWD)",
+    "program": "Computer Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 341,
+    "closing_rank": 341
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow (PWD)",
+    "program": "Computer Science and Business (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 459,
+    "closing_rank": 459
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow (PWD)",
+    "program": "Computer Science and Business (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 847,
+    "closing_rank": 847
+  },
+  {
+    "institute": "Indian Institute of Information Technology Lucknow (PWD)",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 236,
+    "closing_rank": 236
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 581,
+    "closing_rank": 703
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad (PWD)",
+    "program": "Data Science and Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 786,
+    "closing_rank": 857
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Dharwad (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 995,
+    "closing_rank": 995
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 491,
+    "closing_rank": 491
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh (PWD)",
+    "program": "Electronics and Communication Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 574,
+    "closing_rank": 574
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh (PWD)",
+    "program": "Electronics and Communication Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 932,
+    "closing_rank": 932
+  },
+  {
+    "institute": "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh (PWD)",
+    "program": "Mechanical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1086,
+    "closing_rank": 1086
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 773,
+    "closing_rank": 994
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 819,
+    "closing_rank": 819
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam (PWD)",
+    "program": "Computer Science and Engineering with specialization in Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 556,
+    "closing_rank": 556
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam (PWD)",
+    "program": "Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 692,
+    "closing_rank": 692
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Kottayam (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 931,
+    "closing_rank": 931
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 673,
+    "closing_rank": 741
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1261,
+    "closing_rank": 1261
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Ranchi (PWD)",
+    "program": "Electronics and Communication Engineering (with Specialization of Embedded Systems and Internet of Things) (4 Years, B. Tech / B. Tech (Hons.))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1151,
+    "closing_rank": 1151
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 440,
+    "closing_rank": 651
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur (PWD)",
+    "program": "Computer Science Engineering (Artificial Intelligence and Machine Learning) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 584,
+    "closing_rank": 584
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur (PWD)",
+    "program": "Computer Science Engineering (Data Science and Analytics) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 504,
+    "closing_rank": 504
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur (PWD)",
+    "program": "Computer Science Engineering (Human Computer Interaction and Gaming Technology) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 473,
+    "closing_rank": 473
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 879,
+    "closing_rank": 940
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Nagpur (PWD)",
+    "program": "Electronics and Communication Engineering (Internet of Things) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 758,
+    "closing_rank": 758
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Pune (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 336,
+    "closing_rank": 416
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Pune (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 367,
+    "closing_rank": 367
+  },
+  {
+    "institute": "Indian Institute of Information Technology (IIIT) Pune (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 647,
+    "closing_rank": 752
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 647,
+    "closing_rank": 845
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1196,
+    "closing_rank": 1196
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhagalpur (PWD)",
+    "program": "Mechatronics and Automation Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1455,
+    "closing_rank": 1455
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1348,
+    "closing_rank": 1348
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 492,
+    "closing_rank": 519
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Computer Science and Engineering (Artificial Intelligence) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 666,
+    "closing_rank": 666
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Computer Science and Engineering (Cyber Physical System) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 917,
+    "closing_rank": 917
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 836,
+    "closing_rank": 836
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Computer Science and Engineering (Data Science) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 719,
+    "closing_rank": 719
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 939,
+    "closing_rank": 1122
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Information Technology (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 942,
+    "closing_rank": 998
+  },
+  {
+    "institute": "Indian Institute of Information Technology Bhopal (PWD)",
+    "program": "Physics and Computational Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1525,
+    "closing_rank": 1525
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 633,
+    "closing_rank": 633
+  },
+  {
+    "institute": "Indian Institute of Information Technology Surat (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 656,
+    "closing_rank": 656
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Agartala (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1075,
+    "closing_rank": 1075
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka (PWD)",
+    "program": "Artificial Intelligence and Data Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 398,
+    "closing_rank": 398
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 532,
+    "closing_rank": 532
+  },
+  {
+    "institute": "Indian institute of information technology, Raichur, Karnataka (PWD)",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1087,
+    "closing_rank": 1087
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara (PWD)",
+    "program": "Artificial Intelligence (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 808,
+    "closing_rank": 808
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD) (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 938,
+    "closing_rank": 1140
+  },
+  {
+    "institute": "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD) (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1224,
+    "closing_rank": 1224
+  }
+]

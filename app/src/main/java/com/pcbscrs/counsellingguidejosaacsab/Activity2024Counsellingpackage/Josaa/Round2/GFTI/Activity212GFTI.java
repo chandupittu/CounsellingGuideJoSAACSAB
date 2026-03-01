@@ -1,0 +1,53 @@
+package com.pcbscrs.counsellingguidejosaacsab.Activity2024Counsellingpackage.Josaa.Round2.GFTI;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.widget.Button;
+
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+import com.pcbscrs.counsellingguidejosaacsab.CategoryDetailsActivity12;
+import com.pcbscrs.counsellingguidejosaacsab.R;
+
+public class Activity212GFTI extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_2_1_2_gfti);
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
+
+        // Set click listeners for category buttons
+        setCategoryClickListener(R.id.btn_open, "General/Open");
+        setCategoryClickListener(R.id.btn_ews, "EWS");
+        setCategoryClickListener(R.id.btn_obc, "OBC-NCL");
+        setCategoryClickListener(R.id.btn_sc, "SC");
+        setCategoryClickListener(R.id.btn_st, "ST");
+    }
+
+    private void setCategoryClickListener(int buttonId, final String category) {
+        Button button = findViewById(buttonId);
+        button.setOnClickListener(v -> {
+            Intent intent = new Intent(this, CategoryDetailsActivity12.class);
+            intent.putExtra("category", category);
+            intent.putExtra("instituteType", "GFTI - Round 2");
+            startActivity(intent);
+            overridePendingTransition(R.anim.fade_in, R.anim.fade_out);
+        });
+    }
+
+    @Override
+    public void finish() {
+        super.finish();
+        overridePendingTransition(R.anim.fade_in, R.anim.fade_out);
+    }
+}

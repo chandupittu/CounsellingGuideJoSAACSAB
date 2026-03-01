@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.JOSAACSABCounselling2026">
+        <activity
+            android:name=".ActivityInstitutesRankingListpackage.GFTI.Activity3GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityInstitutesRankingListpackage.NIT.Activity3NIT"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityInstitutesRankingListpackage.IIT.Activity3IIT"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityInstitutesRankingListpackage.IIIT.Activity3IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityInstitutesRankingListpackage.IIIT.Govt.Activity31Govt"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityInstitutesRankingListpackage.IIIT.PPP.Activity32PPP"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityInstitutesRankingListpackage.ActivityInstitutesRankingList"
+            android:exported="false" />
+        <activity
+            android:name=".ResultsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.App.Results" /> <!-- Main App Activities -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.App.Starting">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ActivityRankInput12"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Activity2025Counselling"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Activity2024Counselling"
+            android:exported="false" /> <!-- JOSAA/CSAB Main Screens -->
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Activity1Josaa"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Activity1Csab"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Activity2Josaa"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Activity2Csab"
+            android:exported="false" /> <!-- Round Screens -->
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round1.Activity11Round1"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round2.Activity11Round2"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round3.Activity11Round3"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round4.Activity11Round4"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round5.Activity11Round5"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round6.Activity11Round6"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round1.Activity12Round1"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round2.Activity12Round2"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round3.Activity12Round3"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round1.Activity21Round1"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round2.Activity21Round2"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round3.Activity21Round3"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round4.Activity21Round4"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round5.Activity21Round5"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round1.Activity22Round1"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round2.Activity22Round2"
+            android:exported="false" /> <!-- Institute Type Screens (IIT, NIT, etc.) -->
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round1.IIT.Activity111IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round1.NIT.Activity111NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round1.IIIT.Activity111IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round1.GFTI.Activity111GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round2.IIT.Activity112IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round2.NIT.Activity112NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round2.IIIT.Activity112IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round2.GFTI.Activity112GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round3.IIT.Activity113IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round3.NIT.Activity113NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round3.IIIT.Activity113IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round3.GFTI.Activity113GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round4.IIT.Activity114IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round4.NIT.Activity114NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round4.IIIT.Activity114IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round4.GFTI.Activity114GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round5.IIT.Activity115IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round5.NIT.Activity115NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round5.IIIT.Activity115IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round5.GFTI.Activity115GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round6.IIT.Activity116IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round6.NIT.Activity116NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round6.IIIT.Activity116IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Josaa.Round6.GFTI.Activity116GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round1.NIT.Activity121NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round1.IIIT.Activity121IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round1.GFTI.Activity121GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round2.NIT.Activity122NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round2.IIIT.Activity122IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round2.GFTI.Activity122GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round3.NIT.Activity123NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round3.IIIT.Activity123IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2025Counsellingpackage.Csab.Round3.GFTI.Activity123GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round1.IIT.Activity211IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round1.NIT.Activity211NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round1.IIIT.Activity211IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round1.GFTI.Activity211GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round2.IIT.Activity212IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round2.NIT.Activity212NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round2.IIIT.Activity212IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round2.GFTI.Activity212GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round3.IIT.Activity213IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round3.NIT.Activity213NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round3.IIIT.Activity213IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round3.GFTI.Activity213GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round4.IIT.Activity214IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round4.NIT.Activity214NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round4.IIIT.Activity214IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round4.GFTI.Activity214GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round5.IIT.Activity215IIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round5.NIT.Activity215NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round5.IIIT.Activity215IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Josaa.Round5.GFTI.Activity215GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round1.NIT.Activity221NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round1.IIIT.Activity221IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round1.GFTI.Activity221GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round2.NIT.Activity222NIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round2.IIIT.Activity222IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".Activity2024Counsellingpackage.Csab.Round2.GFTI.Activity222GFTI"
+            android:exported="false" /> <!-- Generic Details Activity -->
+        <activity
+            android:name=".CategoryDetailsActivity12"
+            android:exported="false" /> <!-- Other Activities -->
+        <activity
+            android:name=".ActivityPackagesOfInstitutepackage.ActivityPackagesOfInstitutes"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPackagesOfInstitutepackage.IIT.Activity6IIT"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPackagesOfInstitutepackage.NIT.Activity6NIT"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPackagesOfInstitutepackage.IIIT.Activity6IIIT"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPackagesOfInstitutepackage.GFTI.Activity6GFTI"
+            android:exported="false" />
+        <activity
+            android:name=".ActivitySeatsAvailablepackage.ActivitySeatsAvailable"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityPreferenceOrderpackage.ActivityPreferenceOrder"
+            android:exported="false" />
+        <activity
+            android:name=".ActivityInstituteDisplayList12"
+            android:exported="false" />
+        <activity android:name=".ActivityPackagesOfInstitutepackage.InstituteDetailsActivity" android:exported="false"/>
+        <activity android:name=".ActivityPackagesOfInstitutepackage.InstituteSelectionActivity" android:exported="false"/>
+        <activity android:name=".ActivityPackagesOfInstitutepackage.InstitutePlacementActivity" android:exported="false"/>
+    </application>
+
+</manifest>

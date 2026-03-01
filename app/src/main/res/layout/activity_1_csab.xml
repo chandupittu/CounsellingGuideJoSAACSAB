@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity2025Counsellingpackage.Csab.ActivityCsab">
+
+    <Button
+        android:id="@+id/ARound1"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:backgroundTint="#020C45"
+        android:text="Round 1"
+        app:layout_constraintBottom_toTopOf="@+id/ARound2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/ARound2"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#020C45"
+        android:text="Round 2"
+        app:layout_constraintBottom_toTopOf="@+id/ARound3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ARound1" />
+
+    <Button
+        android:id="@+id/ARound3"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#020C45"
+        android:text="Round 3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ARound2" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

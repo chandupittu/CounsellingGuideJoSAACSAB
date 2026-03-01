@@ -1,0 +1,779 @@
+[
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1912,
+    "closing_rank": 2069
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 3450,
+    "closing_rank": 3646
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 426,
+    "closing_rank": 525
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 923,
+    "closing_rank": 1035
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 886,
+    "closing_rank": 1041
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 2136,
+    "closing_rank": 2167
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 671,
+    "closing_rank": 767
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1367,
+    "closing_rank": 1367
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Engineering Physics (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1749,
+    "closing_rank": 1801
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 661,
+    "closing_rank": 727
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1272,
+    "closing_rank": 1573
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 2712,
+    "closing_rank": 2851
+  },
+  {
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "program": "Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 2057,
+    "closing_rank": 2211
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Aerospace Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 219,
+    "closing_rank": 404
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Aerospace Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 41,
+    "closing_rank": 41
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Aerospace Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1160,
+    "closing_rank": 1160
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Applied Geophysics (4 Years, Bachelor of Science)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1123,
+    "closing_rank": 1311
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Applied Geophysics (4 Years, Bachelor of Science)",
+    "gender": "Female-only",
+    "opening_rank": 2839,
+    "closing_rank": 2839
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "BS in Mathematics (4 Years, Bachelor of Science)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 397,
+    "closing_rank": 397
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "BS in Mathematics (4 Years, Bachelor of Science)",
+    "gender": "Female-only",
+    "opening_rank": 1085,
+    "closing_rank": 1085
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Chemical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 321,
+    "closing_rank": 481
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Chemical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 37,
+    "closing_rank": 37
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Chemical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1018,
+    "closing_rank": 1139
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Chemistry (4 Years, Bachelor of Science)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 986,
+    "closing_rank": 1353
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Chemistry (4 Years, Bachelor of Science)",
+    "gender": "Female-only",
+    "opening_rank": 2621,
+    "closing_rank": 2621
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 522,
+    "closing_rank": 725
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "10P",
+    "closing_rank": "10P"
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1442,
+    "closing_rank": 1643
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 5,
+    "closing_rank": 20
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 3,
+    "closing_rank": 3
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 38,
+    "closing_rank": 53
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Economics (4 Years, Bachelor of Science)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 498,
+    "closing_rank": 554
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Economics (4 Years, Bachelor of Science)",
+    "gender": "Female-only",
+    "opening_rank": 978,
+    "closing_rank": 978
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 51,
+    "closing_rank": 113
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 11,
+    "closing_rank": 11
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 235,
+    "closing_rank": 396
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 178,
+    "closing_rank": 265
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 36,
+    "closing_rank": 36
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Electrical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",
+    "gender": "Female-only",
+    "opening_rank": 430,
+    "closing_rank": 443
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Energy Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 381,
+    "closing_rank": 488
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Energy Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "23P",
+    "closing_rank": "23P"
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Energy Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1422,
+    "closing_rank": 1422
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Engineering Physics (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 135,
+    "closing_rank": 475
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Engineering Physics (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1172,
+    "closing_rank": 1172
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Environmental Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 802,
+    "closing_rank": 942
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Environmental Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 2213,
+    "closing_rank": 2213
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Industrial Engineering and Operations Research (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 161,
+    "closing_rank": 222
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Industrial Engineering and Operations Research (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 711,
+    "closing_rank": 711
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 201,
+    "closing_rank": 335
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay (PWD)",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "13P",
+    "closing_rank": "13P"
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 859,
+    "closing_rank": 1086
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Metallurgical Engineering and Materials Science (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 580,
+    "closing_rank": 912
+  },
+  {
+    "institute": "Indian Institute of Technology Bombay",
+    "program": "Metallurgical Engineering and Materials Science (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1515,
+    "closing_rank": 1782
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in General Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1494,
+    "closing_rank": 1658
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in General Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 2826,
+    "closing_rank": 282
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in Materials Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 1778,
+    "closing_rank": 2056
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in Materials Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 3511,
+    "closing_rank": 3511
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 529,
+    "closing_rank": 614
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 1303,
+    "closing_rank": 1303
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in Microelectronics & VLSI (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 898,
+    "closing_rank": 996
+  },
+  {
+    "institute": "Indian Institute of Technology Mandi",
+    "program": "B.Tech in Microelectronics & VLSI (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 2405,
+    "closing_rank": 2405
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi",
+    "program": "Chemical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 425,
+    "closing_rank": 530
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi (PWD)",
+    "program": "Chemical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "35P",
+    "closing_rank": "35P"
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi",
+    "program": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 555,
+    "closing_rank": 747
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi (PWD)",
+    "program": "Civil Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "42P",
+    "closing_rank": "42P"
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 22,
+    "closing_rank": 34
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": 91,
+    "closing_rank": 133
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi",
+    "program": "Electrical Engineering (Power and Automation) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 163,
+    "closing_rank": 185
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi (PWD)",
+    "program": "Electrical Engineering (Power and Automation) (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 34,
+    "closing_rank": 34
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 58,
+    "closing_rank": 87
+  },
+  {
+    "institute": "Indian Institute of Technology Delhi (PWD)",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 9,
+    "closing_rank": 9
+  },
+  {
+    "institute": "Indian Institute of Technology Indore",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 170,
+    "closing_rank": 216
+  },
+  {
+    "institute": "Indian Institute of Technology Indore (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 13,
+    "closing_rank": 13
+  },
+  {
+    "institute": "Indian Institute of Technology Indore",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 438,
+    "closing_rank": 543
+  },
+  {
+    "institute": "Indian Institute of Technology Indore (PWD)",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "41P",
+    "closing_rank": "41P"
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 45,
+    "closing_rank": 78
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 5,
+    "closing_rank": 7
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 230,
+    "closing_rank": 333
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur (PWD)",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "21P",
+    "closing_rank": "21P"
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur",
+    "program": "Electronics and Electrical Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 132,
+    "closing_rank": 257
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur (PWD)",
+    "program": "Electronics and Electrical Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "4P",
+    "closing_rank": "4P"
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 513,
+    "closing_rank": 585
+  },
+  {
+    "institute": "Indian Institute of Technology Kharagpur (PWD)",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "36P",
+    "closing_rank": "36P"
+  },
+  {
+    "institute": "Indian Institute of Technology Kanpur",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 35,
+    "closing_rank": 50
+  },
+  {
+    "institute": "Indian Institute of Technology Kanpur (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 6,
+    "closing_rank": 6
+  },
+  {
+    "institute": "Indian Institute of Technology Kanpur",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 149,
+    "closing_rank": 234
+  },
+  {
+    "institute": "Indian Institute of Technology Kanpur (PWD)",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 39,
+    "closing_rank": 39
+  },
+  {
+    "institute": "Indian Institute of Technology Madras",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 21,
+    "closing_rank": 29
+  },
+  {
+    "institute": "Indian Institute of Technology Madras (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 4,
+    "closing_rank": 4
+  },
+  {
+    "institute": "Indian Institute of Technology Madras",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 68,
+    "closing_rank": 184
+  },
+  {
+    "institute": "Indian Institute of Technology Madras (PWD)",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 17,
+    "closing_rank": 17
+  },
+  {
+    "institute": "Indian Institute of Technology Madras",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 324,
+    "closing_rank": 469
+  },
+  {
+    "institute": "Indian Institute of Technology Madras (PWD)",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "32P",
+    "closing_rank": "32P"
+  },
+  {
+    "institute": "Indian Institute of Technology Roorkee",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 63,
+    "closing_rank": 95
+  },
+  {
+    "institute": "Indian Institute of Technology Roorkee (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 8,
+    "closing_rank": 8
+  },
+  {
+    "institute": "Indian Institute of Technology Roorkee",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 150,
+    "closing_rank": 249
+  },
+  {
+    "institute": "Indian Institute of Technology Roorkee (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 18,
+    "closing_rank": 18
+  },
+  {
+    "institute": "Indian Institute of Technology Roorkee",
+    "program": "Mathematics & Computing (5 Years, Bachelor of Science and Master of Science (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 179,
+    "closing_rank": 270
+  },
+  {
+    "institute": "Indian Institute of Technology Roorkee (PWD)",
+    "program": "Mathematics & Computing (5 Years, Bachelor of Science and Master of Science (Dual Degree))",
+    "gender": "Gender-Neutral",
+    "opening_rank": 38,
+    "closing_rank": 38
+  },
+  {
+    "institute": "Indian Institute of Technology (ISM) Dhanbad",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 326,
+    "closing_rank": 445
+  },
+  {
+    "institute": "Indian Institute of Technology (ISM) Dhanbad (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 28,
+    "closing_rank": 28
+  },
+  {
+    "institute": "Indian Institute of Technology (ISM) Dhanbad (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "20P",
+    "closing_rank": "20P"
+  },
+  {
+    "institute": "Indian Institute of Technology Ropar (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 32,
+    "closing_rank": 32
+  },
+  {
+    "institute": "Indian Institute of Technology (BHU) Varanasi (PWD)",
+    "program": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": 15,
+    "closing_rank": 15
+  },
+  {
+    "institute": "Indian Institute of Technology (BHU) Varanasi (PWD)",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "29P",
+    "closing_rank": "29P"
+  },
+  {
+    "institute": "Indian Institute of Technology (BHU) Varanasi (PWD)",
+    "program": "Electronics Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "40P",
+    "closing_rank": "40P"
+  },
+  {
+    "institute": "Indian Institute of Technology Guwahati (PWD)",
+    "program": "Electronics and Communication Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": "30P",
+    "closing_rank": "30P"
+  },
+  {
+    "institute": "Indian Institute of Technology Guwahati (PWD)",
+    "program": "Mathematics and Computing (4 Years, Bachelor of Technology)",
+    "gender": "Female-only",
+    "opening_rank": "1P",
+    "closing_rank": "1P"
+  },
+  {
+    "institute": "Indian Institute of Technology Guwahati (PWD)",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "22P",
+    "closing_rank": "22P"
+  },
+  {
+    "institute": "Indian Institute of Technology Tirupati (PWD)",
+    "program": "Electrical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "37P",
+    "closing_rank": "37P"
+  },
+  {
+    "institute": "Indian Institute of Technology Jammu (PWD)",
+    "program": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+    "gender": "Gender-Neutral",
+    "opening_rank": "43P",
+    "closing_rank": "43P"
+  }
+]

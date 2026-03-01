@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#808080</color>
+
+    <!-- Professional Gold Theme -->
+    <color name="gold_200">#FFECB3</color> <!-- Light Accent -->
+    <color name="gold_500">#FFC107</color> <!-- Main Brand Gold -->
+    <color name="gold_700">#FFA000</color> <!-- Darker Primary (for App Bar) -->
+
+    <!-- Neutral Text Colors -->
+    <color name="grey_800">#424242</color> <!-- Primary Text -->
+    <color name="grey_600">#757575</color> <!-- Secondary Text -->
+
+    <!-- App-specific Colors -->
+    <color name="dark_blue">#020C45</color>
+
+    <!-- Legacy Colors (can be removed later) -->
+    <color name="blue_500">#2196F3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="orange">#FF9800</color>
+</resources>

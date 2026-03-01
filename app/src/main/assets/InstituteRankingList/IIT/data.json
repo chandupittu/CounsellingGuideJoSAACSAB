@@ -1,0 +1,140 @@
+[
+  {
+    "rank": 1,
+    "institute": "Indian Institute of Technology Bombay",
+    "city": "Mumbai",
+    "state": "Maharashtra"
+  },
+  {
+    "rank": 2,
+    "institute": "Indian Institute of Technology Delhi",
+    "city": "Delhi",
+    "state": "Delhi"
+  },
+  {
+    "rank": 3,
+    "institute": "Indian Institute of Technology Madras",
+    "city": "Chennai",
+    "state": "Tamil Nadu"
+  },
+  {
+    "rank": 4,
+    "institute": "Indian Institute of Technology Kharagpur",
+    "city": "Kharagpur",
+    "state": "West Bengal"
+  },
+  {
+    "rank": 5,
+    "institute": "Indian Institute of Technology kanpur",
+    "city": "Kanpur",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "rank": 6,
+    "institute": "Indian Institute of Technology Guwahati",
+    "city": "Guwahati",
+    "state": "Assam"
+  },
+  {
+    "rank": 7,
+    "institute": "Indian Institute of Technology Roorkee",
+    "city": "Roorkee",
+    "state": "Uttarakhand"
+  },
+  {
+    "rank": 8,
+    "institute": "Indian Institute of Technology (BHU) Varanasi",
+    "city": "Varanasi",
+    "state": "Uttar Pradesh"
+  },
+  {
+    "rank": 9,
+    "institute": "Indian Institute of Technology Hyderabad",
+    "city": "Sangareddy",
+    "state": "Telangana"
+  },
+  {
+    "rank": 10,
+    "institute": "Indian Institute of Technology Patna",
+    "city": "Patna",
+    "state": "Bihar"
+  },
+  {
+    "rank": 11,
+    "institute": "Indian Institute of Technology Ropar",
+    "city": "Ropar",
+    "state": "Panjab"
+  },
+  {
+    "rank": 12,
+    "institute": "Indian Institute of Technology Jodhpur",
+    "city": "Jodhpur",
+    "state": "Rajasthan"
+  },
+  {
+    "rank": 13,
+    "institute": "Indian Institute of Technology Indore",
+    "city": "Indore",
+    "state": "Madhya Pradesh"
+  },
+  {
+    "rank": 14,
+    "institute": "Indian Institute of Technology Gandhinagar",
+    "city": "Gandhinagar",
+    "state": "Gujarat"
+  },
+  {
+    "rank": 15,
+    "institute": "Indian Institute of Technology Mandi",
+    "city": "Mandi",
+    "state": "Himachal Pradesh "
+  },
+  {
+    "rank": 16,
+    "institute": "Indian Institute of Technology (ISM) Dhanbad",
+    "city": "Dhanbad",
+    "state": "Jharkhand"
+  },
+  {
+    "rank": 17,
+    "institute": "Indian Institute of Technology Bhubaneswar",
+    "city": "Bhubaneswar",
+    "state": "Odisha"
+  },
+  {
+    "rank": 18,
+    "institute": "Indian Institute of Technology Palakkad",
+    "city": "Palakkad",
+    "state": "Kerala"
+  },
+  {
+    "rank": 19,
+    "institute": "Indian Institute of Technology Tirupati",
+    "city": "Tirupati",
+    "state": "Andhra Pradesh"
+  },
+  {
+    "rank": 20,
+    "institute": "Indian Institute of Technology Jammu",
+    "city": "Jammu",
+    "state": "Jammu and Kashmir"
+  },
+  {
+    "rank": 21,
+    "institute": "Indian Institute of Technology Bhilai",
+    "city": "Bhilai",
+    "state": "Chhattisgarh"
+  },
+  {
+    "rank": 22,
+    "institute": "Indian Institute of Technology Dharwad",
+    "city": "Dharwad",
+    "state": "Karnataka"
+  },
+  {
+    "rank": 23,
+    "institute": "Indian Institute of Technology Goa",
+    "city": "Goa",
+    "state": "Goa"
+  }
+]
